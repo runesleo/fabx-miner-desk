@@ -160,17 +160,38 @@ Offline tests use fake providers and fixed fixtures for calculations, ownership 
 
 ## Roadmap
 
+Let miners evaluate a rig from a public example and see when the data was updated and which numbers are estimates.
+
+### Now
+
+- [ ] Complete a sample calculation on mobile and desktop without connecting a wallet. Check production, costs, units and time window against the source.
+- [ ] Test delayed sync, missing data and recovery. Show the last covered time during a delay and distinguish missing values from zero.
+
+Verify the same revision against these checks. Where a candidate already exists, test it before starting another implementation.
+
+### Next
+
+Validate a rig with enough history and distinguish replacement cost, estimated resale value and insufficient evidence.
+
+### Later
+
+Consider additional miners and paid alerts after repeat use and explicit demand for notifications.
+
+### Previous milestones and proposals
+
+Unscheduled ideas below need evidence of demand.
+
 **Coverage**
-- [ ] Extend support to official TapeOut miners beyond the current FabX integration, with explicit chain and market boundaries.
+- Extend support to official TapeOut miners beyond the current FabX integration, with explicit chain and market boundaries.
 
 **Miner valuation**
-- [ ] Improve rig valuation with longer production histories, market depth, and clearer separation of replacement cost from resale estimates.
+- Improve rig valuation with longer production histories, market depth, and clearer separation of replacement cost from resale estimates.
 
 **Distribution**
 - [x] Static hosting on FabX DeWeb, with Cloudflare Pages APIs for stats, alert registration, feedback, and verification forwarding.
 
 **Alerts**
-- [ ] Deliver rig income Telegram alerts to beta sign-ups; later offer them as a paid plan, with the dashboard staying free.
+- Deliver rig income Telegram alerts to beta sign-ups; later offer them as a paid plan, with the dashboard staying free.
 
 ## About the author
 
